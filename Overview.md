@@ -11,16 +11,3 @@ Every item has mining speed multiplier
 All saving and loading of information in the world happens in one single place. This information includes, player inventory, world seed, chunks, and more.
 * All information about the world, is saved in world.json
 * All information about the player in the world is saved in player.json
-
-# Entities
-
-# Item
-An item can place a block or entity or do its own thing when the user left or right clicks.
-A few properties of the item:
-* String id
-* Title
-* icon
-* Click actions
-* A list of Tags
-* Max Durability
-* Max stack size
