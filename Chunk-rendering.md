@@ -30,7 +30,8 @@ https://youtu.be/ouNONhk3tnw?t=65&feature=shared
 
 
 ## Details
-if the vertex sampled all 8 voxel positions, it would result in the model picking up its own light values which would usually be 0. this is not good
+if the vertex sampled all 8 voxel positions, it would result in the model picking up its own light values which would usually be 0. this is not good.
+
 [<img src="https://github.com/zipCoder933/Xbuilders/blob/main/notes/images/s1.png" width="300"/>](image.png)
 
 
