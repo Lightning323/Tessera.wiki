@@ -22,7 +22,7 @@ Sunlight updating is highly optimized to make it as fast as possible. The basic 
 
   
 
-#initial light propagation
+# initial light propagation
 1. Start with all bright nodes
 2. Go down the world and paint darkness 
 3. Go down again and check for every transparent block that is 0
