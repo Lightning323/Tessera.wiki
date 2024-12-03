@@ -19,22 +19,7 @@ Sunlight updating is highly optimized to make it as fast as possible. The basic 
 3. Propagate the nodes
    1. Same as initial light propagation 
 
-So far we have effectively halved the time. The bottleneck now is the propagation when there are too many initial nodes
-* the BFS algorithm can set too many nodes for repropagation
-* (The erasure BFS already uses a hash set when adding re-propagation nodes)
-* Sometimes the erasure BFS can take a while
 
-
-If we can somehow reduce the number of re-propagation nodes 
-* we could check if the perimeter sun is less than the inside sun before adding it to the erasure queue
-* We could have every other node get erased (checkerboard pattern)
-* We could make the propagation use a hash-set of nodes?
-* Maybe we could iterate over each initial node first 
-* Maybe we could take off the top node instead of the first one (removing the last item in a list is faster)
-* Maybe we could use an executor service and mutithread it somehow?
-  * The information about what nodes to skip is encoded in the blocks
-  * Nodes that have already been completed will know it when they measure the block state 
-  * We could divide the initial nodes, giving an equal portion to each
   
 
 ###  With initial light propagation, we
