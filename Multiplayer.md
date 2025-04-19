@@ -1,15 +1,33 @@
-# New Multiplayer
 
-## Client and server world
+# Client and server world
      * On single player, the worlds chunks are directly connected to the local server
      * On a multiplayer game, whenever the chunk "acesses a chunk" the chunk is requested by the client
 
-## Block set/delete/update events (server or client?)
-* On the peer to peer system, it was always on both due to there being no distinction
-* The block may want to do things on the server AND the client when a block is set so...
-    * When an event fires, the same event will be run on the client and the server
-    * In the event, we have to check where we are to make sure the client exists before doing things on the client, and the same goes for the server
+# Block setting and updating
+When the client changes a block, it ONLY:
+1. sets the block (visual)
+2. updates lighting (visual)
+3. updates chunk mesh (visual)
 
+It sends the event to the server, and the server
+1. updates lighting
+2. executes any events associated with the block
+3. updates neighboring blocks
+4. sends all block changes to the clients that are connected (including the player that changed the block)
+
+## If events that are triggered (set block for instance) want to do things on the client
+### Sync Data via Block State
+ If your block has a block with data, you can:
+ 1. Modify the block data on the server.
+ 2. When the client has its data changed, preform a client-side update
+
+### Fire a Custom Packet
+ If the action isn’t tied to a block entity or block state, the server can send a custom network packet to nearby clients.
+
+
+# World chunk loading
+The client loads chunks around the player on its own by and requests them from the server.
+The servers job is to supply chunks to the player when it wants them
 
 
 
