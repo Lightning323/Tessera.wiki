@@ -1,7 +1,7 @@
 
 # Client and server world
-     * On single player, the worlds chunks are directly connected to the local server
-     * On a multiplayer game, whenever the chunk "accesses a chunk" the chunk is requested by the client
+On single player, the worlds chunks are directly connected to the local server
+On a multiplayer game, whenever the chunk "accesses a chunk" the chunk is requested by the client
 
 The client shouldn't need the server for anything except when it starts up a local server for singleplayer mode.
 
