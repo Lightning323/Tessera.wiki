@@ -1,20 +1,26 @@
-# Joining world
+# New Multiplayer
 
-1. When we join a world, we create a world that can get overridden when we join the game. If we want to contribute to the world, it has to be online
-   1. We name the world something unique
-   2. Hide the play buttons
-   3. prevent the joined players from saving the world, otherwise the other players might make changes that the host doesn’t know about and that could cause problems.
-      1. The joined player might cause changes that don’t get overridden
+## Client and server world
+     * On single player, the worlds chunks are directly connected to the local server
+     * On a multiplayer game, whenever the chunk "acesses a chunk" the chunk is requested by the client
 
-⠀
-1. If the host leaves, everyone else must leave too. The host cant be missing out on changes from other players
-2. For players that already have a copy of the world:
-   1. we only have to send the chunks from the host that were modified after the last multiplayer game was hosted.
+## Block set/delete/update events (server or client?)
+* On the peer to peer system, it was always on both due to there being no distinction
+* The block may want to do things on the server AND the client when a block is set so...
+    * When an event fires, the same event will be run on the client and the server
+    * In the event, we have to check where we are to make sure the client exists before doing things on the client, and the same goes for the server
 
-## Copying worlds between computers
 
-1. If we just want a copy of the world for ourselves, we can make a copy of the world
-2. This also requires renaming feature
+
+
+
+***
+***
+***
+***
+***
+
+# Old multiplayer
 
 ⠀
 ## We can’t fix conflicts for a major reason:
