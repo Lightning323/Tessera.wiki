@@ -1,3 +1,6 @@
+# Chunk layout
+Each chunk in xbuilders is 32x32x32 in size.
+
 # Chunk File Format
 The chunk file is formatted as follows:
 10 bytes of metadata, voxels, entities
@@ -9,4 +12,4 @@ The chunk file is formatted as follows:
 ## entities
  * An example of how entity is written:     ```entity id id x x y y z z  data... \n```
 
-(The voxel and entity bit at the beginning  of the line is used to prevent the first byte of the id from being confused with newline byte)
+(The voxel and entity bit at the beginning of the line is used to prevent the first byte of the id from being confused with newline byte)
