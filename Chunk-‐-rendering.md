@@ -1,7 +1,14 @@
 # Chunk Mesh
+
+## Greedy Meshing
 Chunk meshes are generated using greedy meshing.
 https://0fps.net/2012/06/30/meshing-in-a-minecraft-game/
 
+This demo is a stripped-down example of Greedy meshing:
+[greedy meshing demo.md](https://github.com/user-attachments/files/23570865/greedy.meshing.demo.md)
+
+
+## Mesh vertices
 Each vertex contains the following properties:
 * position (x,y,z)
 * UV coordinates (u,v)
@@ -24,7 +31,8 @@ In order to save memory and improve performance, these properties are packed int
 | 2       | 10   | V                        |
 | 3       | 16   | texture                  |
 | 3       | 16   | packed light             |
-# What is the optimal way to render light in a chunk mesh?
+
+# Chunk mesh Light rendering
 
 - Minecraft renders light by setting the color of vertices to match the light values of the chunk, so yes. Minecraft bakes lighting into the chunk mesh
 - Entity lighting is determined by the light of a voxel at the entity's feet.
