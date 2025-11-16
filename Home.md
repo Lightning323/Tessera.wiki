@@ -1,5 +1,5 @@
-# Welcome to the Xbuilders wiki!
-Here contains the notes for all of the code and how it is designed.
+# Welcome to the Wiki!
+Here contains the notes for the design of the game, we discuss the many challenges of building a voxel game similar to Minecraft, and the solutions I have discovered and come up with to solve these challenges.
 
 # Binary JSON format (NBT data)
 Minecraft uses NBT (binary) data as a special format that can store anything in byte format. In this game the "NBT" data format if you will is actually an open source binary JSON format known as ["Smile" using fasterXML](https://github.com/FasterXML/smile-format-specification)
